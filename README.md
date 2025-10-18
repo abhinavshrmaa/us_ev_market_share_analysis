@@ -1,5 +1,5 @@
-🚗 US EV Market Share Analysis
-📊 Project Overview
+# 🚗 US EV Market Share Analysis
+## 📊 Project Overview
 
 This project analyzes the Electric Vehicle (EV) market share across the United States to uncover adoption patterns, state-wise performance, and the role of alternative fuels.
 The goal is to identify where EV adoption is thriving and where infrastructure investment is most needed.
@@ -7,13 +7,13 @@ The goal is to identify where EV adoption is thriving and where infrastructure i
 The dataset was sourced from AnalystBuilder.com
  and includes vehicle counts and fuel-type distribution for all 51 U.S. states.
 
-🧰 Tools and Technologies Used
+##🧰 Tools and Technologies Used
 
 Microsoft Excel → Numerical standardization
 
 SQL (PostgreSQL) → Data Cleaning, Querying and deriving insights
 
-🧹 Data Preparation
+## 🧹 Data Preparation
 
 The dataset was cleaned and standardized to ensure analytical consistency:
 
@@ -25,7 +25,7 @@ Verified missing values
 
 Ensured consistent state names and fuel-type categories
 
-❓ Key Questions Answered
+## ❓ Key Questions Answered
 
 What percentage of vehicles in each state are EVs, PHEVs, HEVs, and gasoline?
 
@@ -35,14 +35,14 @@ Which alternative fuels (biodiesel, ethanol, hydrogen) are significant vs. niche
 
 Where should policymakers prioritize EV infrastructure investment based on adoption trends and gaps in support?
 
-🧮 Methodology
-1. Data Standardization (Excel)
+## 🧮 Methodology
+### 1. Data Standardization (Excel)
 
 Cleaned and formatted numerical columns
 
 Ensured consistent naming conventions
 
-2. SQL Analysis
+### 2. SQL Analysis
 
 Calculated percentages of EVs, PHEVs, HEVs, and gasoline vehicles by state
 
@@ -52,7 +52,7 @@ Analyzed significance of alternative fuels (biodiesel, ethanol, hydrogen)
 
 Derived policy recommendations based on trends and adoption gaps
 
-📈 Key Insights
+## 📈 Key Insights
 
 California leads with the highest EV volume.
 
@@ -60,4 +60,4 @@ California, District of Columbia, Hawaii, and Washington demonstrate the highest
 
 Gasoline vehicles dominate with more than 80% market share in almost all states, highlighting the long transition ahead for full electrification.
 
-Dataset: AnalystBuilder.com
+Dataset: *AnalystBuilder.com*
