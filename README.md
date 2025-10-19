@@ -7,7 +7,7 @@ The goal is to identify where EV adoption is thriving and where infrastructure i
 The dataset was sourced from AnalystBuilder.com
  and includes vehicle counts and fuel-type distribution for all 51 U.S. states.
 
-##🧰 Tools and Technologies Used
+## 🧰 Tools and Technologies Used
 
 Microsoft Excel → Numerical standardization
 
